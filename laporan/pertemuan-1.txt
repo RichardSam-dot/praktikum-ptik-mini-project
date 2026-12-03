@@ -1,0 +1,3 @@
+Pertemuan 1
+Topik: Pengenalan Komponen-komponen PC
+Ringkasan: Praktikum ini bertujuan untuk mengajak mahasiswa/i mengenali konsep dasar dan mendalami secara spesifik tentang apa saja komponen-komponen komputer kita.
